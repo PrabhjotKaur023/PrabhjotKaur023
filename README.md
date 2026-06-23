@@ -4,7 +4,6 @@
 
 ### Building intelligent systems that solve real-world problems.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Software+Engineering;Artificial+Intelligence;Data+Analytics;Automation+Engineering;Always+Learning+🚀"/>
 
 </div>
 
@@ -40,7 +39,7 @@ class PrabhjotKaur:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,js,django,flask,git,github,vscode,linux,bootstrap,postgresql,tensorflow" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,js,django,git,github,vscode,tensorflow" />
 
 </div>
 
@@ -54,16 +53,6 @@ class PrabhjotKaur:
 - 🏗️ Backend Development
 - 🔒 Security & Testing
 - ☁️ Scalable Software Systems
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=PrabhjotKaur023&theme=tokyonight&no-frame=true&margin-w=10&row=1"/>
-
-</div>
 
 ---
 
